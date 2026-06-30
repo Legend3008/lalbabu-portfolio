@@ -48,11 +48,13 @@ export default function About() {
             viewport={{ once: true, amount: 0.2 }}
           >
             <GlassCard className="p-1">
-              <div className="aspect-square rounded-xl bg-gradient-to-br from-blue-500/20 via-purple-500/20 to-cyan-500/20 flex items-center justify-center">
-                <span className="text-8xl md:text-9xl font-bold bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-                  LY
-                </span>
-              </div>
+              <div className="w-72 h-72 rounded-full overflow-hidden border-4 border-blue-500 shadow-xl">
+  <img
+    src="/images/profile.jpg"
+    alt="Lalbabu Yadav"
+    className="w-full h-full object-cover"
+  />
+</div>
             </GlassCard>
           </motion.div>
 
